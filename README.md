@@ -1,3 +1,5 @@
+<img width="719" height="286" alt="Screenshot 2026-12-27 133824" src="https://github.com/user-attachments/assets/28d5c3f4-15e1-42ee-b7a0-3e4f1f6510fd" />
+
 # DevMate AI
 
 Assistente AI da riga di comando per lo sviluppo software: conversa con l'utente, usa
